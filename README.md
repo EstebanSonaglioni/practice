@@ -1,0 +1,1 @@
+This is a repo to store exercises of platforms like HackerRank and so.
